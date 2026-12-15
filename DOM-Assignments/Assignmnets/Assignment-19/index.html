@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="card ">
+         <h2> My Card </h2>
+         <p> Welcome to JavaScript DOM! </p>
+    </div>
+    <button id="btn"> Change Card </button>
+
+    <script>
+        let card=document.getElementById("card")
+        let btn=document.getElementById("btn")
+
+        btn.addEventListener("click", function(){
+            card.style.boxShadow="2px 2px 10px gray"
+            card.style.backgroundColor="lightgray"
+        })
+    </script>
+</body>
+</html>

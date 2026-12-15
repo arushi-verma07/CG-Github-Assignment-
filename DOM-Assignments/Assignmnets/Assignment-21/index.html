@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            width: 200px;
+            padding: 30px;
+            margin-bottom:20px;
+            background-color:lightgray;
+            text-align: center;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    
+       <div id="box"> Locked </div>
+
+       <button id="btn"> Toggle </button>
+
+       <script> 
+         
+          let box = document.getElementById("box")
+          let btn = document.getElementById("btn")
+          
+          btn.addEventListener("click", function(){
+            if(box.textContent === "Locked"){
+               box.textContent = "Unlocked";
+               box.style.backgroundColor = "lightgreen";
+            }
+            else{
+                box.textContent = "Locked";
+                box.style.backgroundColor = "lightgrey"
+            }
+          })
+
+       </script>
+
+</body>
+</html>
