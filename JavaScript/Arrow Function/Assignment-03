@@ -1,0 +1,336 @@
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const book = {
+    title : "Harry Potter",
+    author : "JK Rawling",
+    pages : 501
+}
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const nothing = {
+    string : "string",
+    num : 1234,
+    bool : "true"
+}
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const person = {
+    abc : "abc",
+    def : 1234,
+    ghi : "false",
+    jkl : ["abc", "def", "ghi", "jkl", "mno"],
+    mno : {
+        pqr : "true",
+        stu : "vwxyz"
+    }
+}
+
+// console.log(person.jkl[1]);
+// console.log(person.mno.pqr);
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const allType = {
+    string : "string",
+    num : 12345,
+    bool : "false",
+    arr : ["red", "blue", "green", "yellow"],
+    obj : {
+        name : "Rahul",
+        age : 23,
+
+    }
+}
+
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const student = {
+    name : "Suresh",
+    greet: function(){
+        return "Hello, "+ this.name;
+    }
+}
+
+
+
+// console.log(student.greet());
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let details = {
+    name: "Rahul",
+    age: 20,
+    city: "Delhi"
+}
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let productDetails = {
+    name: "iQOO NEO 10R",
+    price: 28000,
+    availability: true
+}
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// An object groups related data under one name, making code more organized, readable, and easier to manage than using separate variables.
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student = {
+    name: "Rahul",
+    age: 18,
+    course: "BCA"
+};
+
+let book = {
+    title: "JavaScript Basics",
+    author: "John",
+    price: 500
+};
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let car = {
+    brand: "Toyota",
+    model: "Fortuner",
+    color: "Black",
+    year: 2025,
+    price: 3500000
+};
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const student = {
+    name: "Mukesh",
+    age: 23,
+    course: "B.Tech",
+    isStudent: true
+};
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const oldObject = new Object();
+oldObject.name = "Rahul";
+oldObject.name = 19;
+oldObject.name = 85;
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// let employee = {
+//     name: "Ramesh",
+//     age: 34,
+//     isAlive: true
+// }
+
+function employee(name, age, isAlive) {
+    this.name = name;
+    this.age = age;
+    this.isAlive = isAlive;
+}
+
+const employee1= new employee("Priya", 26, true);
+const employee2= new employee("Mukesh", 31, true);
+
+console.log(employee1);
+console.log(employee2);
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function car(name, color, isWorthIt) {
+    this.name = name;
+    this.color = color;
+    this.isWorthIt = isWorthIt;
+}
+
+const car1 = new car("Bugatti", "Blue", "HELL YEAH!!!");
+const car2 = new car("Fortuner", "Black", "YES!!!");
+
+console.log(car1);
+console.log(car2);
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function students(name, age, isStudent, marks){
+    this.name = name;
+    this.age = age;
+    this.isStudent = isStudent;
+    this.marks = marks;
+}
+
+const student1 = new students("Mukesh", 18, true, 87);
+const student2 = new students("Priya", 17, true, 89);
+
+console.log(student1);
+console.log(student2);
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student2 = {
+    name: "Rahul",
+    age: 18,
+    course: "BCA"
+};
+
+
+console.log(student2.name);
+console.log(student2.age);
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let obj = {
+    space: " "
+}
+
+console.log(obj.space);
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student4 = {
+    name: "Rahul",
+    age: 18
+};
+
+let key1 = "name";
+
+console.log(student4[key1]); 
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+const student = {
+    name: "Mukesh",
+    age: 23,
+    course: "B.Tech",
+    isStudent: true,
+    isAlive: true
+};
+
+console.log(student.name);
+console.log(student.age);
+console.log(student.course);
+console.log(student.isStudent);
+console.log(student.isAlive);
+
+console.log(student["name"]);
+console.log(student["age"]);
+console.log(student["course"]);
+console.log(student["isStudent"]);
+console.log(student["isAlive"]);
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student3 = {
+    name: "Rahul",
+    age: 18
+};
+
+let key = "name";
+
+console.log(student3[key]); 
+
+console.log(student3.key); 
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student = {
+    name: "Rahul",
+    age: 18
+};
+
+student.course = "BCA";
+
+console.log(student);
+
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let book = {
+    title: "JavaScript Basics"
+};
+
+book["book price"] = 500;
+
+console.log(book);
+
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let car = {};
+
+car.brand = "Toyota";
+car.model = "Fortuner";
+car.color = "Black";
+car.year = 2025;
+
+console.log(car);
+
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let student2 = {
+    name: "Aman",
+    age: 19
+};
+
+student2.course = "BCA";
+student2["student grade"] = "A";
+
+console.log(student2);
+
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+let laptop = {};
+
+laptop.brand = "ASUS";
+laptop.model = "TUF A15";
+
+laptop["RAM size"] = "16GB";
+laptop["GPU name"] = "RTX 3050";
+
+console.log(laptop);
+
+
+
