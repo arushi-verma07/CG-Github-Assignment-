@@ -1,0 +1,671 @@
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var score = 85;
+var newScore = score;
+
+newScore = 95;
+
+console.log(score);    // 85
+console.log(newScore); // 95
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Chetan",
+    age: 21
+};
+
+var temp = student;
+
+temp.name = "Rahul";
+
+console.log(student); // { name: "Rahul", age: 21 }
+console.log(temp);    // { name: "Rahul", age: 21 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var marks = [70, 80, 90];
+var copyMarks = marks;
+
+copyMarks.push(95);
+
+console.log(marks);     // [70, 80, 90, 95]
+console.log(copyMarks); // [70, 80, 90, 95]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var city = "Pune";
+var newCity = city;
+
+newCity = "Mumbai";
+
+console.log(city);    // Pune
+console.log(newCity); // Mumbai
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// 40
+// 60
+
+// Reason: Numbers are primitive values, so assigning one variable to another creates an independent copy of the value.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Sneha
+
+// Reason: Both obj1 and obj2 refer to the same object.
+// Changing the name through obj2 also affects obj1.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Value Datatype stores primitive values directly.
+// When assigned to another variable, a separate copy is created.
+
+// Example:
+var a = 10;
+var b = a;
+b = 20;
+
+console.log(a); // 10
+console.log(b); // 20
+
+// Reference Datatype stores a reference to an object in memory.
+// When assigned to another variable, the reference is copied.
+
+// Example:
+var obj1 = { name: "Rahul" };
+var obj2 = obj1;
+
+obj2.name = "Aman";
+
+console.log(obj1.name); // Aman
+console.log(obj2.name); // Aman
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function updateNumber(num) {
+    num = 100;
+}
+
+var number = 50;
+
+updateNumber(number);
+
+console.log(number); // 50
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function updateStudent(student) {
+    student.marks = 95;
+}
+
+var student = {
+    name: "Rahul",
+    marks: 80
+};
+
+updateStudent(student);
+
+console.log(student); // { name: "Rahul", marks: 95 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function addLanguage(languages) {
+    languages.push("JavaScript");
+}
+
+var programmingLanguages = ["Python", "Java"];
+
+addLanguage(programmingLanguages);
+
+console.log(programmingLanguages); // ["Python", "Java", "JavaScript"]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+function replaceStudent(student) {
+    student = {
+        name: "Aman",
+        marks: 90
+    };
+}
+
+var originalStudent = {
+    name: "Rahul",
+    marks: 80
+};
+
+replaceStudent(originalStudent);
+
+console.log(originalStudent); // { name: "Rahul", marks: 80 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// 50
+
+// Reason: The function receives a copy of the number value.
+// Changing the parameter does not change the original variable.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Delhi
+
+// Reason: The function receives a copy of the object's reference.
+// Both references point to the same object, so its city gets updated.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// JavaScript always passes arguments by value.
+// For objects, the copied value is a reference to the object.
+// This is called Call by Sharing because both variables can access
+// and modify the same object, but reassigning the parameter
+// does not change the original variable's reference.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var user = {
+    name: "Meera"
+};
+
+user.name = "Ananya";
+
+console.log(user); // { name: "Ananya" }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var colors = ["Red", "Blue"];
+
+colors.push("Green");
+
+console.log(colors); // ["Red", "Blue", "Green"]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Rahul",
+    marks: 85
+};
+
+Object.freeze(student);
+
+student.marks = 95;
+student.city = "Ahmedabad";
+
+console.log(student); // { name: "Rahul", marks: 85 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var numbers = [10, 20, 30];
+
+Object.freeze(numbers);
+
+// numbers.push(40); // TypeError in strict mode
+// numbers[0] = 100; // Change is ignored in non-strict mode
+
+console.log(numbers); // [10, 20, 30]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Hello
+
+// Reason: Strings are immutable in JavaScript.
+// We cannot directly change an individual character of a string.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// { title: "JS" }
+
+// Reason: Object.freeze() prevents adding, deleting,
+// or changing properties of the frozen object.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Mutable data can be changed after creation.
+// Immutable data cannot be changed after creation.
+
+// We can make an object immutable using Object.freeze().
+// It prevents adding, deleting, or changing its properties.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Rahul",
+    age: 21,
+    course: "CSE"
+};
+
+console.log(Object.keys(student)); // ["name", "age", "course"]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var employee = {
+    name: "Aman",
+    salary: 40000,
+    department: "IT"
+};
+
+console.log(Object.values(employee)); // ["Aman", 40000, "IT"]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var laptop = {
+    brand: "ASUS",
+    ram: "16GB",
+    price: 75000
+};
+
+var entries = Object.entries(laptop);
+
+for (var entry of entries) {
+    console.log(entry); // ["brand", "ASUS"], ["ram", "16GB"], ["price", 75000]
+}
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var obj1 = {
+    name: "Rahul",
+    age: 22
+};
+
+var obj2 = {
+    course: "JavaScript",
+    city: "Ahmedabad"
+};
+
+var combined = Object.assign({}, obj1, obj2);
+
+console.log(combined);
+// { name: "Rahul", age: 22, course: "JavaScript", city: "Ahmedabad" }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Tata Nexon
+
+// Reason: car.info() calls the info method.
+// The this keyword refers to the car object.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// true
+// false
+
+// Reason: The in operator checks whether a property exists
+// inside an object.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// The this keyword refers to the object that is calling the method.
+// It helps us access the object's properties inside its method.
+
+var car = {
+    brand: "Tata",
+    model: "Nexon",
+
+    info: function() {
+        console.log(this.brand + " " + this.model);
+    }
+};
+
+car.info(); // Tata Nexon
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var s1 = {
+    name: "Rahul",
+    marks: 85
+};
+
+var s2 = Object.assign({}, s1);
+
+s2.marks = 95;
+
+console.log(s1); // { name: "Rahul", marks: 85 }
+console.log(s2); // { name: "Rahul", marks: 95 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var employee1 = {
+    name: "Aman",
+    salary: 40000
+};
+
+var employee2 = { ...employee1 };
+
+employee2.name = "Rohan";
+
+console.log(employee1); // { name: "Aman", salary: 40000 }
+console.log(employee2); // { name: "Rohan", salary: 40000 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var arr1 = [10, 20, 30];
+
+var arr2 = arr1.slice();
+
+arr2.push(40);
+
+console.log(arr1); // [10, 20, 30]
+console.log(arr2); // [10, 20, 30, 40]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var numbers1 = [5, 10, 15];
+
+var numbers2 = [...numbers1];
+
+numbers2[0] = 100;
+
+console.log(numbers1); // [5, 10, 15]
+console.log(numbers2); // [100, 10, 15]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// 10
+// 20
+
+// Reason: Object.assign() creates a new object with copied properties.
+// Changing obj2 does not affect obj1.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// [1, 2, 3]
+// [1, 2, 3, 4]
+
+// Reason: The spread operator creates a new array.
+// Adding an element to b does not affect a.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Using assignment (=) copies only the reference,
+// so both variables point to the same object.
+
+// Object.assign() and the spread operator create a new object
+// with copied properties, so top-level changes remain independent.
+// However, nested objects are still shared in a shallow copy.
+
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Rahul",
+    age: 21,
+    city: "Ahmedabad"
+};
+
+var jsonData = JSON.stringify(student);
+
+console.log(jsonData); // {"name":"Rahul","age":21,"city":"Ahmedabad"}
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var convertedObject = JSON.parse(jsonData);
+
+console.log(convertedObject.name); // Rahul
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var employee = {
+    name: "Aman",
+    salary: 40000
+};
+
+var jsonString = JSON.stringify(employee);
+var employeeCopy = JSON.parse(jsonString);
+
+employeeCopy.salary = 50000;
+
+console.log(employee);     // { name: "Aman", salary: 40000 }
+console.log(employeeCopy); // { name: "Aman", salary: 50000 }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var manualJSON = '{"name":"Riya","marks":92}';
+
+var studentData = JSON.parse(manualJSON);
+
+console.log(studentData.marks); // 92
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// {"name":"Sneha","marks":91}
+
+// Reason: JSON.stringify() converts a JavaScript object into a JSON string.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Ravi
+
+// Reason: JSON.parse() converts a JSON string into a JavaScript object.
+// We can then access its properties using dot notation.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// A JavaScript object is a data structure used in JavaScript programs.
+// JSON is a text format used to store and exchange data.
+
+// JSON cannot store functions because it supports data values
+// like strings, numbers, booleans, arrays, objects, and null.
+// Functions are not valid JSON values.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var original = {
+    name: "Rahul",
+    address: {
+        city: "Delhi"
+    }
+};
+
+var shallow = Object.assign({}, original);
+
+shallow.address.city = "Mumbai";
+
+console.log(original); // { name: "Rahul", address: { city: "Mumbai" } }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var original2 = {
+    name: "Aman",
+    address: {
+        city: "Pune"
+    }
+};
+
+var deep = JSON.parse(JSON.stringify(original2));
+
+deep.address.city = "Ahmedabad";
+
+console.log(original2); // { name: "Aman", address: { city: "Pune" } }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Riya",
+    subjects: ["Math", "Science"]
+};
+
+var copy = Object.assign({}, student);
+
+copy.subjects.push("English");
+
+console.log(student.subjects); // ["Math", "Science", "English"]
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var person = {
+    name: "Rahul",
+    address: {
+        city: "Delhi"
+    }
+};
+
+var shallowCopy = Object.assign({}, person);
+var deepCopy = JSON.parse(JSON.stringify(person));
+
+shallowCopy.address.city = "Mumbai";
+deepCopy.address.city = "Pune";
+
+console.log(person);      // { name: "Rahul", address: { city: "Mumbai" } }
+console.log(shallowCopy); // { name: "Rahul", address: { city: "Mumbai" } }
+console.log(deepCopy);    // { name: "Rahul", address: { city: "Pune" } }
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Ahmedabad
+
+// Reason: The nested address object is shared in a shallow copy.
+// So changing the city in the copy also changes the original.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Surat
+
+// Reason: Deep copy creates a separate nested address object.
+// So changing the copy does not affect the original.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Shallow copy creates a new top-level object, but nested objects
+// and arrays are still shared between the original and the copy.
+
+// Deep copy creates separate copies of nested objects and arrays too.
+
+// We should prefer deep copy when we want to modify nested data
+// without affecting the original object.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-01>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var student = {
+    name: "Rahul",
+    address: {
+        city: "Ahmedabad",
+        pincode: 380001
+    }
+};
+
+console.log(student.address.city); // Ahmedabad
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-02>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var students = [
+    { name: "Riya", marks: 85 },
+    { name: "Aman", marks: 90 },
+    { name: "Karan", marks: 78 }
+];
+
+console.log(students[1].name); // Aman
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-03>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+students.push({ name: "Sneha", marks: 95 });
+
+students[0].marks = 88;
+
+console.log(students);
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-04>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+var batch = {
+    batchName: "JavaScript Beginners",
+    students: [
+        { name: "Rahul", marks: 85 },
+        { name: "Aman", marks: 90 }
+    ]
+};
+
+console.log(batch.students[0].name); // Rahul
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-05>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Pune
+// Mumbai
+
+// Reason: First, the city is Pune.
+// After updating the city property, it becomes Mumbai.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-06>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// Output:
+// Ananya
+
+// Reason: push() adds a new student object at the end of the array.
+// Index 2 refers to the newly added student.
+
+
+// <<<<<<<<<<<<<<<<<<<<<<<<<<<<< Question-07>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+// A nested object is an object inside another object.
+
+// An array of objects stores multiple objects inside an array.
+// It is useful for storing related data like students, products,
+// and employees. We can easily loop through, access, and update them.
