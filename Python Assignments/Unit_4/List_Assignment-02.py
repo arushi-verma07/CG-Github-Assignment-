@@ -319,3 +319,153 @@
 
 # print("Final list:", numbers)
 # print("Total elements:", len(numbers))
+
+
+# question no.-----------------31
+# student_name=int(input("enter how many student do you want? :"))
+# string=[]
+# for i in range(1,student_name+1):
+#     string_name=str(input(f"enter student {i} name :"))
+#     string.append(string_name)
+#     print(f"student names: {string}")
+
+# # question no.-----------------32
+# n=int(input("how many numbers do you want ?:"))
+# store=[]
+# even_list=[]
+# for i in range(1,n+1):
+#     num=int(input(f"enter number {i} :"))
+#     store.append(num)
+#     if num %2==0:
+#         even_list.append(num)
+#     print(f"original list : {store}")
+#     print(f"even numbers : {even_list}")
+    
+# # question no.-----------------33
+# first = [10, 20, 30]
+# second = first
+# first.append(40)
+# print("first list:",first)
+# print("second list:",second)
+# print("same object",first is second)
+
+# # question no.-----------------34
+# original = [2, 4, 6, 8]
+# copy=original.copy()
+# copy.append(10)
+# print("original list:",original)
+# print("copied list :",copy)
+# print(id(original)==id(copy))
+
+# # question no.-----------------35
+# original = [[1, 2], [3, 4]]
+# copied = original.copy()
+# copied[0].append(5)
+# copied[1]=[7,8]
+# print("Original:", original)
+# print("Copied:", copied)
+
+# # question no.-----------------36
+# numbers = [10, 20, 40, 50]
+# n=int(input("enter a number :"))
+# index=int(input("enter a index"))
+# numbers.insert(index,n)
+# print(numbers)
+
+# # question no.-----------------37
+# names = ["Riya", "Aman", "Karan"]
+# name=str(input("enter your name:"))
+# names.insert(0,name)
+# print("updated names:",names)
+
+# # question no.-----------------38
+# morning_batch = ["Aarav", "Riya", "Kabir"]
+# evening_batch = ["Meera", "Dev"]
+# morning_batch.extend(evening_batch)
+# print("morning batch:",morning_batch)
+# print("evening batch:",evening_batch)
+    
+# # question no.-----------------39
+# numbers=[]
+# numbers.extend([10,20])
+# numbers.extend([30,40,50])
+# print("final list:",numbers)
+# print("length:",len(numbers))
+    
+# # question no.-----------------40
+# numbers=[10,20,30,40,50]
+# removed=numbers.pop()
+# print("updated list :", numbers)
+# print("Removed value:", removed)
+
+# # question no.-----------------41
+# numbers = [5, 10, 15, 20, 25, 30]
+# index=int(input("enter index to remove:"))
+# removed=numbers.pop(index)
+# print("removed value :",removed)
+# print("updated list",numbers)
+
+# # question no.-----------------42
+# numbers = [10, 20, 30, 20, 40, 20]
+# n=int(input("enter value to remove:"))
+# remove=numbers.remove(n)
+# print("updated list:",numbers)
+
+# # question no.-----------------43
+# numbers=[10,20,30,40,50,60,70]
+# del numbers[1]
+# del numbers[2:4]
+# print("final list:",numbers)    
+
+# # question no.-----------------44
+# subjects = ["Python", "Maths", "English", "Physics"]
+
+# subjects.clear()
+
+# print("Subjects:", subjects)
+# print("Length:", len(subjects))
+    
+# # question no.-----------------45
+# numbers = [12, 25, 18, 25, 30, 25]
+# n=int(input("enter a num:"))
+# print("First occurrence index:",numbers.index(n))
+ 
+# # question no.-----------------46
+# numbers = [2, 4, 2, 6, 2, 8, 4, 10]
+# n=int(input("enter number:"))
+# print(f"{n} occurs",numbers.count(n),"times.")
+    
+# # question no.-----------------47
+# numbers = [45, 12, 78, 23, 9, 56]
+# print("Ascending order :",numbers.sort())
+# numbers.sort(reverse=True)
+# print("descending order:",numbers.reverse())
+    
+# # question no.-----------------48
+# names = ["Rohan", "Aman", "Meera", "Karan", "Asha"]
+# print("Sorted names:",names.sort())
+
+# # question no.-----------------49
+# numbers = [10, 30, 20, 50, 40]
+# print("Before reverse",numbers)
+# numbers.reverse()
+# print("After reverse",numbers)
+
+# # question no.-----------------50
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+
+# print("First element:", matrix[0][0])
+
+# matrix[0][0] = 10
+
+# print("Updated matrix:", matrix)
+
+# print("Matrix elements:")
+
+# for row in matrix:
+#     for col in row:
+#         print(col)
