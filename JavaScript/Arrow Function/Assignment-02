@@ -1,0 +1,512 @@
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let arr = ["A", "B", "A", "C", "A"];
+
+console.log(arr.lastIndexOf("A"));
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let arr2 = ["X", "Y", "Z", "Y", "X"];
+
+console.log(arr2.lastIndexOf("Y"));
+console.log(arr2.lastIndexOf("X"));
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let numbers = [10, 20, 30, 20, 50];
+
+console.log(numbers.lastIndexOf(20));
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+indexOf() finds the first occurrence of an element.
+lastIndexOf() finds the last occurrence of an element.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+We use lastIndexOf() when we want to find
+the last occurrence of an element in an array.
+*/
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let arr1 = [10, 20, 30];
+let arr2 = [40, 50, 60];
+
+let result = arr1.concat(arr2);
+
+console.log(result);
+console.log(arr1);
+console.log(arr2);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let num1 = [1, 2];
+let num2 = [3, 4];
+
+let result1 = num1.concat(num2);
+
+console.log(result1);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let array1 = [10, 20];
+let array2 = [30, 40];
+let array3 = [50, 60];
+
+let result2 = array1.concat(array2, array3);
+
+console.log(result2);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+No, concat() does not change the original arrays.
+It creates a new array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+Yes, we can combine more than two arrays
+using a single concat() call.
+*/
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let numbers = [1, 2, 3, 4, 5, 6];
+
+numbers.fill(10);
+
+console.log(numbers);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let arr = [1, 2, 3, 4, 5];
+
+arr.fill(0);
+
+console.log(arr);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let arr2 = [1, 2, 3, 4];
+
+arr2.fill("Hello");
+
+console.log(arr2);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+Yes, fill() changes the original array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+Yes, fill() can change only a part of the array
+by passing start and end indexes.
+*/
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let friends = ["Jenil", "Mahir", "Arjun", "Krishna"];
+
+console.log(friends.includes("Mahir"));
+console.log(friends.includes("Rahul"));
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let numbers = [11, 22, 33, 44];
+
+console.log(numbers.includes(33));
+console.log(numbers.includes(55));
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let subjects = ["Python", "JavaScript", "HTML", "CSS"];
+
+console.log(subjects.includes("Python"));
+console.log(subjects.includes("Java"));
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+includes() returns true if the element is present
+in the array, otherwise it returns false.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+Yes, includes() works with both numbers and strings.
+*/
+
+//<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>
+
+let fruits = ["Apple", "Mango", "Banana", "Orange", "Grapes", "Kiwi"];
+
+console.log(fruits.indexOf("Banana"));
+console.log(fruits.indexOf("Pineapple"));
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>
+
+let letters = ["A", "B", "C", "B", "D"];
+console.log(letters.indexOf("B"));
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>
+
+let students = ["Rahul", "Priya", "Aman", "Neha"];
+console.log(students.indexOf("Aman"));
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>
+
+// indexOf() returns -1 if the element is not found in the array.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>
+
+// If an element appears more than once, indexOf() returns the index of its first occurrence.
+
+
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let languages = ["Python", "JavaScript", "C", "Java"];
+
+let result1 = languages.join(" | ");
+
+console.log(result1);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let arr = ["HTML", "CSS", "JavaScript"];
+
+let result2 = arr.join(" - ");
+
+console.log(result2);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let subjects = ["Maths", "Python", "English"];
+
+let result = subjects.join(" / ");
+
+console.log(result);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+If we do not pass a separator, join() uses a comma
+between the elements.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+join() returns a string.
+*/
+
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>
+
+let numbers = [10, 20, 30, 40, 50];
+
+let removed1 = numbers.pop();
+let removed2 = numbers.pop();
+
+console.log(numbers);
+console.log("Removed values:", removed1, removed2);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>
+
+let colors = ["Red", "Blue", "Green"];
+let removedColor = colors.pop();
+
+console.log(colors);
+console.log("Removed element:", removedColor);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>
+
+let values = [100, 200, 300, 400];
+let removedValue = values.pop();
+
+console.log(removedValue);
+console.log(values);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>
+
+// pop() returns the last element removed from the array.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>
+
+// Calling pop() on an empty array returns undefined.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>
+
+let colors = ["Red", "Blue", "Green"];
+colors.push("Yellow", "Purple");
+console.log(colors);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>
+
+let numbers = [];
+numbers.push(5);
+numbers.push(10);
+numbers.push(15);
+console.log(numbers);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>
+
+let items = ["Pen", "Book"];
+items.push("Eraser", "Scale");
+console.log(items);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>
+
+// push() adds new elements at the end of the array.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>
+
+// Yes, push() changes the original array by adding new elements.
+
+
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+
+let numbers = [10, 20, 30, 40, 50];
+
+console.log(numbers);
+
+numbers.reverse();
+
+console.log(numbers);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let arr = ["A", "B", "C", "D"];
+
+arr.reverse();
+
+console.log(arr);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let cities = ["Ahmedabad", "Surat", "Vadodara", "Rajkot"];
+
+cities.reverse();
+
+console.log(cities);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+reverse() modifies the original array.
+It does not create a new array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+In-place means the changes are made directly
+to the original array.
+*/
+
+
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>
+
+let cities = ["Delhi", "Mumbai", "Ahmedabad", "Pune"];
+
+let removedCity = cities.shift();
+
+console.log(cities);
+console.log("Removed city:", removedCity);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>
+
+let numbers = [10, 20, 30, 40];
+
+let removed1 = numbers.shift();
+let removed2 = numbers.shift();
+
+console.log(numbers);
+console.log("Removed values:", removed1, removed2);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>
+
+let fruits = ["Apple", "Banana", "Mango"];
+
+let removedFruit = fruits.shift();
+
+console.log(removedFruit);
+console.log(fruits);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>
+// shift() removes the first element, while pop() removes the last element from an array.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>
+// shift() returns the first element that was removed from the array.
+
+
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let arr = [5, 10, 15, 20, 25, 30];
+
+let result = arr.slice(2, 5);
+
+console.log(result);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let arr2 = [10, 20, 30, 40, 50];
+
+let result1 = arr2.slice(1, 4);
+
+console.log(result1);
+console.log(arr2);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let numbers = [10, 20, 30, 40, 50, 60];
+
+let result2 = numbers.slice(0, 3);
+
+console.log(result2);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+No, slice() does not modify the original array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+If we omit the second argument, slice() extracts
+elements from the starting index to the end.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let names = ["Jenil", "Mahir", "Arjun"];
+
+names.splice(1, 0, "Krishna");
+
+console.log(names);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let numbers = [10, 20, 30, 40, 50];
+
+numbers.splice(1, 2, 25);
+
+console.log(numbers);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let arr = [100, 200, 300];
+
+arr.splice(1, 1, 250);
+
+console.log(arr);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+slice() extracts elements without changing the original array.
+splice() can add, remove or replace elements in the original array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+Yes, splice() changes the original array.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>
+let movies = ["Avengers", "Inception", "Interstellar", "Titanic"];
+
+let result1 = movies.toString();
+
+console.log(result1);
+
+
+//<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>
+let numbers = [1, 2, 3, 4];
+
+let result2 = numbers.toString();
+
+console.log(result2);
+
+
+//<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>
+let subjects = ["Maths", "English", "Python"];
+
+let result = subjects.toString();
+
+console.log(result);
+
+
+//<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>
+/*
+toString() converts an array into a string using commas.
+join() allows us to choose a separator.
+*/
+
+
+//<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>
+/*
+toString() uses commas to separate the elements.
+*/
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-1 >>>>>>>>>>>>>>>>>>>>
+
+let languages = ["CSS", "JavaScript"];
+languages.unshift("HTML");
+console.log(languages);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-2 >>>>>>>>>>>>>>>>>>>>
+
+let numbers = [20, 30];
+numbers.unshift(5, 10);
+console.log(numbers);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-3 >>>>>>>>>>>>>>>>>>>>
+
+let cities = [];
+cities.unshift("Delhi");
+cities.unshift("Mumbai");
+cities.unshift("Ahmedabad");
+console.log(cities);
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-4 >>>>>>>>>>>>>>>>>>>>
+
+// unshift() adds new elements at the beginning of the array.
+
+
+//<<<<<<<<<<<<<<<<<<<< Question-5 >>>>>>>>>>>>>>>>>>>>
+
+// Yes, unshift() can add multiple elements at once by passing them as arguments.
